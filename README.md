@@ -1,4 +1,5 @@
 # 🤖 AI Model Response Parser
+Enrique Chavez | Developer
 
 A production-grade Python utility for parsing and filtering nested JSON responses from AI models. Used in real-world AI agent systems processing millions of data points.
 
